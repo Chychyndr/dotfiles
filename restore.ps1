@@ -1,7 +1,7 @@
 #requires -Version 7.3
 [CmdletBinding()]
 param(
-    [Parameter(Mandatory)][string]$PayloadPath,
+    [string]$PayloadPath = (Join-Path $PSScriptRoot 'configs'),
     [ValidateSet('Windows','Apps','Power','Browsers','Extensions','Windhawk','WindhawkSources')]
     [string[]]$Section = @('Windows','Apps','Power','Browsers','Extensions','Windhawk'),
     [switch]$Apply
@@ -122,6 +122,14 @@ function Restore-File([string]$group,[string]$src,[string]$dst,[string]$mode) {
 }
 
 # Preflight the entire manifest before any configuration is changed.
+if ($manifest.checksums) {
+    foreach ($property in $manifest.checksums.PSObject.Properties) {
+        $src = Source-Path $property.Name
+        if (-not (Test-Path -LiteralPath $src -PathType Leaf)) { throw "Payload file missing: $src" }
+        Assert-NoLink $src
+        if ((Get-FileHash -LiteralPath $src -Algorithm SHA256).Hash -ne $property.Value) { throw "Payload checksum mismatch: $src" }
+    }
+}
 $targets = @{}
 foreach ($entry in $manifest.files) {
     if ($entry.app -ne 'Windows' -and $entry.app -notin $approved) { throw "Unapproved payload application: $($entry.app)" }
@@ -189,7 +197,10 @@ if ('Windows' -in $Section) {
     $cursorFiles = @($roles | ForEach-Object { Join-Path $cursorDir $win.cursor.roles[$_] })
     $missing = @($cursorFiles | Where-Object { -not (Test-Path -LiteralPath $_ -PathType Leaf) })
     try {
-        if ($Apply -and $missing.Count -gt 0) { throw 'One or more cursor files are missing. No cursor registry settings changed.' }
+        $cursorPayload = @($manifest.files | Where-Object { $_.section -eq 'Windows' -and $_.source -like 'assets/cursors/*' })
+        if ($missing.Count -gt 0 -and ($Apply -or $cursorPayload.Count -ne $roles.Count)) {
+            Result 'Windows' 'Cursor scheme' 'manual' 'Install the saved cursor files from the original local payload first.'
+        } else {
         if ($Apply) {
             Save-Reg 'HKEY_CURRENT_USER\Control Panel\Cursors'
             $reg = Get-Item -LiteralPath $cursorKey
@@ -202,6 +213,7 @@ if ('Windows' -in $Section) {
             New-ItemProperty -LiteralPath $schemeKey -Name $win.cursor.scheme -Value ($cursorFiles -join ',') -PropertyType String -Force | Out-Null
         }
         Result 'Windows' 'Cursor scheme' $(if ($Apply) {'restored'} else {'planned'}) $win.cursor.scheme
+        }
     } catch { Result 'Windows' 'Cursor scheme' 'error' $_.Exception.Message }
     Result 'Windows' 'Default apps / display / audio / fonts / pins' 'manual' 'See payload inventories; Windows-protected and hardware-specific settings are not forced.'
 }
