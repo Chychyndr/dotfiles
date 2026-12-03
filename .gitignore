@@ -1,0 +1,24 @@
+# Local backups and private payloads
+/payload/
+/local-configs/
+/backups/
+/dotfiles-backup/
+/dotfiles-rollback/
+*.zip
+*.7z
+*.kdbx
+*.pfx
+*.p12
+*.pem
+*.key
+*.vscdb*
+.env
+.env.*
+**/auth.json
+**/hosts.yml
+**/report.json
+**/summary.json
+**/probe.json
+**/inventory.json
+**/Cookies
+**/Login Data
