@@ -1,0 +1,54 @@
+name: Check PowerShell
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Parse all scripts
+        shell: pwsh
+        run: |
+          Get-ChildItem -Filter '*.ps1' | ForEach-Object {
+            $tokens = $null
+            $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile($_.FullName,[ref]$tokens,[ref]$errors) | Out-Null
+            if ($errors.Count) {
+              $errors | Format-List | Out-Host
+              throw "Syntax errors: $($_.Name)"
+            }
+          }
+      - name: Validate policy and preview
+        shell: pwsh
+        run: |
+          $policy = Get-Content apps.json -Raw | ConvertFrom-Json
+          $apps = @($policy.apps)
+          if (@($apps | Group-Object name | Where-Object Count -gt 1).Count) { throw 'Duplicate app names' }
+          if (@($apps | Where-Object { $_.install -eq $true }).Count -ne 62) { throw 'Unexpected installation count' }
+          if (@($apps | Where-Object { $_.backup -eq $true }).Count -ne 34) { throw 'Unexpected backup count' }
+          .\install.ps1
+          $root = Join-Path $env:RUNNER_TEMP 'dotfiles-fixture'
+          New-Item -ItemType Directory -Path $root -Force | Out-Null
+          $source = Join-Path $root 'sample.json'
+          '{"theme":"dark"}' | Set-Content -LiteralPath $source
+          $destination = Join-Path $env:LOCALAPPDATA 'dotfiles-ci-probe\settings.json'
+          $manifest = @{
+            schemaVersion = 1
+            files = @(@{
+              app='VS Code'; section='Apps'; source='sample.json'
+              destination='%LOCALAPPDATA%\dotfiles-ci-probe\settings.json'
+              mode='merge-json'; sha256=(Get-FileHash -LiteralPath $source).Hash
+            })
+          }
+          $manifest | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath (Join-Path $root 'manifest.json')
+          .\restore.ps1 -PayloadPath $root -Section Apps
+          if (Test-Path -LiteralPath $destination) { throw 'Preview changed a file' }
+          .\restore.ps1 -PayloadPath $root -Section Apps -Apply
+          if ((Get-Content -LiteralPath $destination -Raw | ConvertFrom-Json).theme -ne 'dark') { throw 'Fixture restore failed' }
+          .\restore.ps1 -PayloadPath $root -Section Apps -Apply
+          if ((Get-Content -LiteralPath $destination -Raw | ConvertFrom-Json).theme -ne 'dark') { throw 'Repeated restore failed' }
