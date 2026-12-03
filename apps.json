@@ -398,19 +398,19 @@
     {
       "name": "TgWsProxy",
       "install": true,
-      "backup": null,
+      "backup": true,
       "source": "unverified"
     },
     {
       "name": "LosslessCut",
       "install": true,
-      "backup": null,
+      "backup": true,
       "source": "unverified"
     },
     {
       "name": "Fork",
       "install": true,
-      "backup": null,
+      "backup": true,
       "source": "unverified"
     },
     {
