@@ -1,0 +1,101 @@
+{
+  "merge": [
+    {
+      "path": "apps/fork/persistence/settings.json",
+      "values": {
+        "MaxConsoleLines": 1000,
+        "MaxConsoleLinesPerSecond": 10,
+        "EnableDiscordBot": false,
+        "UseBetaVersions": false,
+        "ConsoleThrottling": true,
+        "RichPresence": true,
+        "SendTelemetry": false,
+        "SystemTrayOptions": 0
+      }
+    },
+    {
+      "path": "apps/liner/overlay-settings.json",
+      "values": {
+        "enabled": false,
+        "position": "top-center",
+        "shortcut": "Alt+Shift+O",
+        "likeShortcut": "Alt+Shift+L",
+        "mediaShortcuts": {},
+        "volumeHoldRepeats": true,
+        "autoShowOnMinimize": true,
+        "alwaysOnTop": true
+      }
+    },
+    {
+      "path": "apps/liner/Preferences",
+      "values": {
+        "spellcheck": {
+          "dictionaries": [
+            "en-US"
+          ],
+          "dictionary": ""
+        }
+      }
+    },
+    {
+      "path": "apps/nvidia/overrides.json",
+      "values": {
+        "switches": [
+          "nv-combine-processes=false"
+        ]
+      }
+    },
+    {
+      "path": "apps/nvidia/storage.json",
+      "values": {
+        "dpi": 120,
+        "height": 1160,
+        "left": 453,
+        "showCmd": 1,
+        "top": 80,
+        "width": 1623
+      }
+    },
+    {
+      "path": "apps/opencode-desktop/opencode.settings",
+      "values": {
+        "firstLaunchOnboardingComplete": true,
+        "backgroundColor": "#121212",
+        "backgroundNoticeShown": true
+      }
+    },
+    {
+      "path": "apps/opencode-desktop/Preferences",
+      "values": {
+        "spellcheck": {
+          "dictionaries": [
+            "en-US"
+          ],
+          "dictionary": ""
+        }
+      }
+    },
+    {
+      "path": "apps/keeweb/Preferences",
+      "values": {
+        "spellcheck": {
+          "dictionaries": [
+            "ru"
+          ],
+          "dictionary": ""
+        }
+      }
+    },
+    {
+      "path": "apps/keeweb/window-position.json",
+      "values": {
+        "x": 268,
+        "y": 184,
+        "width": 1495,
+        "height": 827,
+        "maximized": false,
+        "fullScreen": false
+      }
+    }
+  ]
+}
