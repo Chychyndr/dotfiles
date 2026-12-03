@@ -1,0 +1,567 @@
+{
+  "apps": [
+    {
+      "name": "Windhawk",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "RamenSoftware.Windhawk",
+      "note": "All mods, global and engine settings, custom sources, relevant mod data."
+    },
+    {
+      "name": "PowerToys",
+      "install": true,
+      "backup": true,
+      "source": "msstore",
+      "packageId": "XP89DCGQ3K6VLD"
+    },
+    {
+      "name": "MakuTweaker",
+      "install": true,
+      "backup": true,
+      "source": "unverified",
+      "note": "Only approved Windows settings; exclude network, privacy, services, tasks and startup."
+    },
+    {
+      "name": "Wallpaper Engine",
+      "install": true,
+      "backup": true,
+      "source": "steam"
+    },
+    {
+      "name": "Everything",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "voidtools.Everything"
+    },
+    {
+      "name": "ShareX",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "ShareX.ShareX"
+    },
+    {
+      "name": "NVIDIA App / Control Panel",
+      "install": true,
+      "backup": true,
+      "source": "unverified"
+    },
+    {
+      "name": "Firefox",
+      "install": true,
+      "backup": true,
+      "source": "unverified"
+    },
+    {
+      "name": "Zen Browser",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "Zen-Team.Zen-Browser"
+    },
+    {
+      "name": "Helium",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "ImputNet.Helium"
+    },
+    {
+      "name": "Omega Proxy Switcher",
+      "install": true,
+      "backup": true,
+      "source": "browser-extension"
+    },
+    {
+      "name": "VS Code",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "Microsoft.VisualStudioCode"
+    },
+    {
+      "name": "Git",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "Git.Git"
+    },
+    {
+      "name": "GitHub CLI",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "GitHub.cli"
+    },
+    {
+      "name": "PowerShell 7",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "Microsoft.PowerShell"
+    },
+    {
+      "name": "Windows Terminal",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "Microsoft.WindowsTerminal"
+    },
+    {
+      "name": "uv",
+      "install": true,
+      "backup": true,
+      "source": "unverified"
+    },
+    {
+      "name": "Visual Studio Build Tools 2022",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "Microsoft.VisualStudio.2022.BuildTools"
+    },
+    {
+      "name": "OpenCode",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "Anomaly.OpenCode.Desktop"
+    },
+    {
+      "name": "Discord",
+      "install": true,
+      "backup": true,
+      "source": "unverified"
+    },
+    {
+      "name": "BetterDiscord",
+      "install": true,
+      "backup": true,
+      "source": "addon"
+    },
+    {
+      "name": "KeeWeb",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "KeeWeb.KeeWeb"
+    },
+    {
+      "name": "Obsidian",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "Obsidian.Obsidian"
+    },
+    {
+      "name": "OBS Studio",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "OBSProject.OBSStudio"
+    },
+    {
+      "name": "Audacity",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "Audacity.Audacity"
+    },
+    {
+      "name": "VLC",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "VideoLAN.VLC"
+    },
+    {
+      "name": "qBittorrent",
+      "install": true,
+      "backup": true,
+      "source": "unverified"
+    },
+    {
+      "name": "Soundpad",
+      "install": true,
+      "backup": true,
+      "source": "steam"
+    },
+    {
+      "name": "Steam",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "Valve.Steam"
+    },
+    {
+      "name": "Prism Launcher",
+      "install": true,
+      "backup": true,
+      "source": "winget",
+      "packageId": "PrismLauncher.PrismLauncher",
+      "note": "Official distribution only; installed variant was reported as modified."
+    },
+    {
+      "name": "Liner",
+      "install": true,
+      "backup": true,
+      "source": "unverified"
+    },
+    {
+      "name": "Sandboxie Plus",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "Sandboxie.Plus"
+    },
+    {
+      "name": "7-Zip",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "7zip.7zip"
+    },
+    {
+      "name": "BCUninstaller",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "Klocman.BulkCrapUninstaller"
+    },
+    {
+      "name": "CrystalDiskInfo",
+      "install": true,
+      "backup": false,
+      "source": "msstore",
+      "packageId": "XP8K4RGX25G3GM"
+    },
+    {
+      "name": "opera-proxy",
+      "install": true,
+      "backup": false,
+      "source": "unverified"
+    },
+    {
+      "name": "zapret",
+      "install": true,
+      "backup": false,
+      "source": "unverified"
+    },
+    {
+      "name": "Happ",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "Happ.Happ"
+    },
+    {
+      "name": "Python 3.12",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "Python.Python.3.12"
+    },
+    {
+      "name": "Python 3.13",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "Python.Python.3.13"
+    },
+    {
+      "name": "Node.js 24",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "OpenJS.NodeJS.24"
+    },
+    {
+      "name": "Go",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "GoLang.Go"
+    },
+    {
+      "name": "Eclipse Temurin JDK 25",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "EclipseAdoptium.Temurin.25.JDK"
+    },
+    {
+      "name": "Windows SDK",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "Microsoft.WindowsSDK.10.0.26100"
+    },
+    {
+      "name": "Wget2",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "GNU.Wget2"
+    },
+    {
+      "name": "FFmpeg",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "Gyan.FFmpeg"
+    },
+    {
+      "name": "Telegram Desktop",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "Telegram.TelegramDesktop"
+    },
+    {
+      "name": "Zoom",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "Zoom.Zoom.EXE"
+    },
+    {
+      "name": "Яндекс Диск",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "Yandex.Disk"
+    },
+    {
+      "name": "Яндекс Музыка",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "Yandex.Music"
+    },
+    {
+      "name": "Roblox",
+      "install": true,
+      "backup": false,
+      "source": "winget",
+      "packageId": "Roblox.Roblox"
+    },
+    {
+      "name": "Deadlock",
+      "install": true,
+      "backup": false,
+      "source": "steam"
+    },
+    {
+      "name": "Rust",
+      "install": true,
+      "backup": false,
+      "source": "steam"
+    },
+    {
+      "name": "GTA V Legacy",
+      "install": true,
+      "backup": false,
+      "source": "steam"
+    },
+    {
+      "name": "Foreskin Fury",
+      "install": true,
+      "backup": false,
+      "source": "steam"
+    },
+    {
+      "name": "HP LaserJet 1020",
+      "install": true,
+      "backup": false,
+      "source": "driver"
+    },
+    {
+      "name": "Драйверы NVIDIA",
+      "install": true,
+      "backup": false,
+      "source": "driver"
+    },
+    {
+      "name": "Драйверы Intel",
+      "install": true,
+      "backup": false,
+      "source": "driver"
+    },
+    {
+      "name": "Драйверы Realtek",
+      "install": true,
+      "backup": false,
+      "source": "driver"
+    },
+    {
+      "name": "TgWsProxy",
+      "install": true,
+      "backup": null,
+      "source": "unverified"
+    },
+    {
+      "name": "LosslessCut",
+      "install": true,
+      "backup": null,
+      "source": "unverified"
+    },
+    {
+      "name": "Fork",
+      "install": true,
+      "backup": null,
+      "source": "unverified"
+    },
+    {
+      "name": "Microsoft Edge",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Oracle JDK 25",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Microsoft Office LTSC 2021",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "LibreOffice",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Adobe Photoshop 2024",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Adobe Premiere Pro 2024",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "FACEIT Anti-Cheat",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Majestic Launcher",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "SIGame",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Fury",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Patriot Viper M2 SSD RGB",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "WD P40 Game Drive",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Verbatim SureFire Gaming",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "KeePassXC",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "ocenaudio",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Tabby",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Clink",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Dadroit",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Chat on Steroids",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "FModel",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "ArtCraft Launcher",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "DeckCraft",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "GridCraft",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "WordCraft",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "SVOI",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Chameleon",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "TranslucentStartMenu",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "AdGuard",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "Docker",
+      "install": false,
+      "backup": false
+    },
+    {
+      "name": "WSL",
+      "install": false,
+      "backup": false
+    }
+  ]
+}
