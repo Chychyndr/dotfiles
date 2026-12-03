@@ -1,6 +1,6 @@
 #requires -Version 5.1
 [CmdletBinding()]
-param()
+param([switch]$Supplement)
 
 $ErrorActionPreference = 'Stop'
 if ($env:OS -ne 'Windows_NT') { throw 'Windows is required.' }
@@ -84,6 +84,7 @@ $homeDir = $env:USERPROFILE
 $docs = [Environment]::GetFolderPath('MyDocuments')
 $pf86 = [Environment]::GetEnvironmentVariable('ProgramFiles(x86)')
 
+if (-not $Supplement) {
 Write-Host 'Collecting Windows settings...'
 Save-Values 'Windows' 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize' @('AppsUseLightTheme','SystemUsesLightTheme','EnableTransparency','ColorPrevalence') 'windows\personalization.json'
 Save-Values 'Windows' 'HKCU:\Software\Microsoft\Windows\DWM' @('ColorPrevalence','AccentColor','AccentColorInactive','ColorizationColor','ColorizationAfterglow') 'windows\colors.json'
@@ -259,7 +260,102 @@ foreach ($app in $approved) {
     if ($log.Count -eq $before) { Log $app 'configuration' 'review' 'No files detected.' }
 }
 
-$summary = foreach ($app in (@('Windows') + $approved)) {
+}
+# Targeted follow-up: collect verified paths without repeating the initial backup.
+$extraApps = @('Windhawk','MakuTweaker','NVIDIA App / Control Panel','Omega Proxy Switcher','Visual Studio Build Tools 2022','OpenCode','KeeWeb','Obsidian','Liner','Fork')
+foreach ($app in ($extraApps | Where-Object { $_ -in $approved })) {
+    Write-Host "Collecting additional settings: $app..."
+    try {
+        switch ($app) {
+            'Windhawk' {
+                $root = Join-Path $program 'Windhawk'
+                Save-Selected $app $root 'apps\windhawk' @('Engine\ModsWritable\mod-storage','UIData\argv.json','UIData\user-data\User\settings.json','UIData\user-data\User\snippets','UIData\extensions\extensions.json')
+                Save-Selected $app (Join-Path $env:ProgramFiles 'Windhawk') 'apps\windhawk\installation' @('windhawk.ini')
+                Log $app 'mod-storage' 'review' 'Resource DLLs and images are local backup only; check redistribution rights before publishing.'
+            }
+            'MakuTweaker' {
+                Log $app 'client_id.txt' 'review' 'Only a client identifier was found; do not copy it. Approved Windows settings are collected separately.'
+            }
+            'NVIDIA App / Control Panel' {
+                Save-Selected $app (Join-Path $local 'NVIDIA Corporation\NVIDIA App') 'apps\nvidia' @('storage.json','overrides.json')
+                Log $app 'NVIDIA DRS' 'review' 'User-defined driver profiles require separate portable export; account and driver databases omitted.'
+            }
+            'Omega Proxy Switcher' {
+                Log $app 'Browser extension' 'review' 'Export profiles or PAC manually; review credentials before publishing.'
+            }
+            'Visual Studio Build Tools 2022' {
+                $installer = Join-Path $pf86 'Microsoft Visual Studio\Installer'
+                $vswhere = Join-Path $installer 'vswhere.exe'
+                $setup = Join-Path $installer 'setup.exe'
+                if ((Test-Path -LiteralPath $vswhere) -and (Test-Path -LiteralPath $setup)) {
+                    $raw = (& $vswhere -products Microsoft.VisualStudio.Product.BuildTools -format json) -join [Environment]::NewLine
+                    $instances = @($raw | ConvertFrom-Json)
+                    $dest = Join-Path $out 'apps\visual-studio-build-tools'
+                    New-Item -ItemType Directory -Path $dest -Force | Out-Null
+                    $index = 0
+                    foreach ($instance in $instances) {
+                        if (-not $instance.installationPath) { continue }
+                        $index++
+                        $file = Join-Path $dest "buildtools-$index.vsconfig"
+                        $arguments = 'export --installPath "{0}" --config "{1}"' -f $instance.installationPath,$file
+                        $process = Start-Process -FilePath $setup -ArgumentList $arguments -WorkingDirectory $out -Wait -PassThru
+                        if ($process.ExitCode -eq 0 -and (Test-Path -LiteralPath $file) -and (Get-Item -LiteralPath $file).Length -gt 0) {
+                            Log $app 'Visual Studio Installer' 'copied' "apps\visual-studio-build-tools\buildtools-$index.vsconfig"
+                        } else { Log $app 'Visual Studio Installer' 'error' "Export exit code: $($process.ExitCode)" }
+                    }
+                    if ($index -eq 0) { Log $app $vswhere 'missing' 'No Build Tools instance detected.' }
+                } else { Log $app $installer 'missing' }
+            }
+            'OpenCode' {
+                $root = Join-Path $roam 'ai.opencode.desktop'
+                Save-Selected $app $root 'apps\opencode-desktop' @('opencode.settings','Preferences')
+                if (Test-Path -LiteralPath $root) {
+                    foreach ($file in Get-ChildItem -LiteralPath $root -File -Filter 'window-state-*.json') {
+                        Save-Path $app $file.FullName ('apps\opencode-desktop\' + $file.Name)
+                    }
+                }
+                Log $app 'service.json / opencode.db' 'review' 'Service configuration and conversation database omitted pending privacy review.'
+            }
+            'KeeWeb' {
+                Save-Selected $app (Join-Path $roam 'KeeWeb') 'apps\keeweb' @('app-settings.dat','window-position.json','Preferences')
+                Log $app 'KeeWeb vaults and file-info.dat' 'review' 'Vaults, cached files and file metadata deliberately omitted.'
+            }
+            'Obsidian' {
+                Log $app 'Cloud-synced vault' 'review' 'Verify .obsidian is included in cloud sync; do not duplicate cloud placeholders or vault content.'
+            }
+            'Liner' {
+                Save-Selected $app (Join-Path $roam '@liner\client') 'apps\liner' @('overlay-settings.json','Preferences')
+                Log $app 'auth/session.json' 'review' 'Authentication and saved tracks omitted.'
+            }
+            'Fork' {
+                Save-Selected $app (Join-Path $roam 'Fork\persistence') 'apps\fork\persistence' @('settings.json')
+                Log $app 'Fork persistence / servers' 'review' 'Server worlds, player profiles, entities and server data omitted; verify product identity before selecting installer.'
+            }
+        }
+    } catch { Log $app 'additional collector' 'error' $_.Exception.Message }
+}
+
+if ($Supplement) {
+    try {
+        $power = @(& powercfg.exe /getactivescheme)
+        $guid = [regex]::Match(($power -join ' '),'[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}').Value
+        if ($guid) {
+            Save-Json 'windows\power-query.json' @(& powercfg.exe /query $guid)
+            Log 'Windows' 'powercfg /query' 'copied' 'windows\power-query.json'
+            $powerFile = Join-Path $out 'windows\active.pow'
+            & powercfg.exe /export $powerFile $guid | Out-Null
+            $code = $LASTEXITCODE
+            if ($code -eq 0 -and (Test-Path -LiteralPath $powerFile) -and (Get-Item -LiteralPath $powerFile).Length -gt 0) {
+                Log 'Windows' 'powercfg' 'copied' 'windows\active.pow'
+            } else {
+                if (Test-Path -LiteralPath $powerFile) { Remove-Item -LiteralPath $powerFile -Force }
+                Log 'Windows' 'powercfg' 'review' "Export failed ($code); power-query.json retained."
+            }
+        } else { Log 'Windows' 'powercfg' 'error' 'Active power scheme GUID not found.' }
+    } catch { Log 'Windows' 'powercfg' 'error' $_.Exception.Message }
+}
+$summaryApps = if ($Supplement) { @('Windows') + @($extraApps | Where-Object { $_ -in $approved }) } else { @('Windows') + $approved }
+$summary = foreach ($app in $summaryApps) {
     $entries = @($log | Where-Object { $_.app -eq $app })
     [pscustomobject]@{
         app=$app
