@@ -48,7 +48,7 @@ function Save-Path($app,$source,$relative) {
 }
 
 function Save-Registry($app,$key,$relative) {
-    $provider = 'Registry::' + $key
+    $provider = 'Registry::' + ($key -replace '^HKLM\\','HKEY_LOCAL_MACHINE\' -replace '^HKCU\\','HKEY_CURRENT_USER\')
     if (-not (Test-Path -LiteralPath $provider)) { Log $app $key 'missing'; return }
     try {
         $dest = Join-Path $out $relative
@@ -167,7 +167,8 @@ foreach ($app in $approved) {
                     Save-Registry $app "$hive\SOFTWARE\Windhawk" "apps\windhawk\$hive.reg"
                     Save-Registry $app "$hive\SOFTWARE\WOW6432Node\Windhawk" "apps\windhawk\$hive-32.reg"
                 }
-                Save-Selected $app (Join-Path $program 'Windhawk') 'apps\windhawk' @('ModsSource','Engine\Mods','EditorWorkspace')
+                Save-Selected $app (Join-Path $program 'Windhawk') 'apps\windhawk' @('ModsSource','EditorWorkspace')
+                Log $app 'Windhawk UIData / Engine' 'review' 'Registry and sources saved; UI profile and compiled engine files excluded pending review.'
                 # Find referenced icon assets in all mod settings, without following directories.
                 $root = 'HKLM:\SOFTWARE\Windhawk\Engine\Mods'
                 if (Test-Path -LiteralPath $root) {
@@ -208,7 +209,15 @@ foreach ($app in $approved) {
             'PowerShell 7' { Save-Selected $app $docs 'apps\powershell' @('PowerShell\Microsoft.PowerShell_profile.ps1','PowerShell\profile.ps1','WindowsPowerShell\Microsoft.PowerShell_profile.ps1','WindowsPowerShell\profile.ps1'); Save-Json 'apps\powershell\modules.json' @(Get-Module -ListAvailable | Select-Object Name,Version -Unique) }
             'Windows Terminal' { Save-Selected $app (Join-Path $local 'Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState') 'apps\terminal' @('settings.json','fragments'); Save-Selected $app (Join-Path $local 'Microsoft\Windows Terminal') 'apps\terminal-unpackaged' @('settings.json','fragments') }
             'uv' { Save-Selected $app (Join-Path $roam 'uv') 'apps\uv' @('uv.toml'); if (Get-Command uv -ErrorAction SilentlyContinue) { Save-Json 'apps\uv\tools.json' @(& uv tool list); Save-Json 'apps\uv\python.json' @(& uv python list --only-installed) } }
-            'Visual Studio Build Tools 2022' { Log $app 'Visual Studio Installer' 'review' 'Export workload configuration (.vsconfig) separately.' }
+            'Visual Studio Build Tools 2022' {
+                $installer = Join-Path $pf86 'Microsoft Visual Studio\Installer'
+                $vswhere = Join-Path $installer 'vswhere.exe'
+                if (Test-Path -LiteralPath $vswhere) {
+                    $instances = @(& $vswhere -products Microsoft.VisualStudio.Product.BuildTools -format json | ConvertFrom-Json)
+                    Save-Json 'apps\visual-studio-build-tools\instances.json' @($instances | Select-Object installationVersion,productId)
+                }
+                Log $app 'Visual Studio Installer' 'review' 'Export workload configuration (.vsconfig) separately.'
+            }
             'OpenCode' { Save-Selected $app (Join-Path $homeDir '.config\opencode') 'apps\opencode' @('opencode.json','opencode.jsonc','AGENTS.md','agents','commands','skills','plugins'); Save-Selected $app (Join-Path $roam 'ai.opencode.desktop') 'apps\opencode-desktop' @('settings.json','config.json') }
             'Discord' { Save-Selected $app (Join-Path $roam 'discord') 'apps\discord' @('settings.json'); Log $app 'Account session' 'review' 'Sign in again; local session data omitted.' }
             'BetterDiscord' { Save-Selected $app (Join-Path $roam 'BetterDiscord') 'apps\betterdiscord' @('data\stable\settings.json','data\stable\custom.css','themes','plugins') }
