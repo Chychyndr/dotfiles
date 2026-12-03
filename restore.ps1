@@ -145,7 +145,7 @@ $running = @{
     'PowerToys'=@('PowerToys'); 'ShareX'=@('ShareX'); 'Everything'=@('Everything','Everything64')
     'Discord'=@('Discord'); 'BetterDiscord'=@('Discord'); 'OBS Studio'=@('obs64'); 'VLC'=@('vlc')
     'Audacity'=@('Audacity'); 'qBittorrent'=@('qbittorrent'); 'LosslessCut'=@('LosslessCut')
-    'KeeWeb'=@('KeeWeb'); 'Windows Terminal'=@('WindowsTerminal'); 'Prism Launcher'=@('prismlauncher')
+    'KeeWeb'=@('KeeWeb'); 'Prism Launcher'=@('prismlauncher')
     'Fork'=@('Fork'); 'Liner'=@('Liner'); 'OpenCode'=@('opencode')
     'TgWsProxy'=@('TgWsProxy'); 'NVIDIA App / Control Panel'=@('NVIDIA app','NVIDIAApp')
 }
@@ -158,6 +158,7 @@ foreach ($entry in $manifest.files) {
     $src = Source-Path $entry.source
     $dst = Destination-Path $entry.destination
     if ($entry.section -eq 'Windhawk' -and ($mods.Count -eq 0 -or $modsMissing.Count -gt 0)) { Result 'Windhawk' $dst 'manual' 'Install all listed Windhawk mods first'; continue }
+    if ($Apply -and $entry.app -eq 'Windows Terminal' -and @(Get-Process -Name WindowsTerminal -ErrorAction SilentlyContinue).Count) { Result $entry.app $dst 'manual' 'Run from classic PowerShell console with Windows Terminal closed'; continue }
     if ($Apply -and $running.ContainsKey($entry.app) -and @(Get-Process -Name $running[$entry.app] -ErrorAction SilentlyContinue).Count) { Result $entry.app $dst 'manual' 'Application still running'; continue }
     Restore-File $entry.app $src $dst $entry.mode
 }
@@ -242,7 +243,7 @@ if ('Windhawk' -in $Section) {
         try {
             $raw = Get-Content -LiteralPath $regFile -Raw
             $headers = [regex]::Matches($raw,'(?m)^\[([^\]\r\n]+)\]\r?$')
-            if ($headers.Count -eq 0 -or $raw -match '(?m)^"[^"]+"=-\s*$') { throw 'Invalid or destructive Windhawk registry export.' }
+            if ($headers.Count -eq 0 -or $raw -match '(?m)^\s*(?:\[-|(?:"[^"]+"|@)=-\s*$)') { throw 'Invalid or destructive Windhawk registry export.' }
             foreach ($header in $headers) {
                 $k = $header.Groups[1].Value
                 if ($k -notmatch '^HKEY_LOCAL_MACHINE\\SOFTWARE\\Windhawk\\(?:(?:Engine\\)?Settings|Engine\\Mods\\[a-z0-9-]+\\Settings|Engine\\ModsWritable\\[a-z0-9-]+\\LocalStorage)$') { throw "Unexpected registry key: $k" }
@@ -272,24 +273,28 @@ if ('Power' -in $Section) {
             & powercfg.exe /query | Set-Content -LiteralPath $old -Encoding utf8
             $undo.Add([pscustomobject]@{type='power';target=$previous;backup=$old;existed=$true})
             $schemes = (& powercfg.exe /list) -join ' '
-            if ($schemes -notmatch [regex]::Escape($power.guid)) {
+            if ($schemes -match [regex]::Escape($power.guid)) {
+                Result 'Power' $power.name 'manual' 'Saved scheme already exists; preserve its current values.'
+            } else {
                 & powercfg.exe /duplicatescheme e9a42b02-d5df-448d-aa00-03f14749eb61 $power.guid | Out-Host
                 if ($LASTEXITCODE -ne 0) { throw 'Cannot create Ultimate Performance scheme.' }
-            } else {
-                & powercfg.exe /export (Join-Path $rollback 'power-target-before.pow') $power.guid | Out-Null
-                if ($LASTEXITCODE -ne 0) { throw 'Existing target scheme could not be backed up; no changes made.' }
+                try {
+                    $failed = 0
+                    foreach ($setting in $power.settings) {
+                        & powercfg.exe /setacvalueindex $power.guid $setting.subgroup $setting.setting $setting.ac | Out-Null
+                        if ($LASTEXITCODE -ne 0) { $failed++ }
+                        & powercfg.exe /setdcvalueindex $power.guid $setting.subgroup $setting.setting $setting.dc | Out-Null
+                        if ($LASTEXITCODE -ne 0) { $failed++ }
+                    }
+                    if ($failed) { throw "$failed unsupported or failed power values; target was not activated." }
+                    & powercfg.exe /setactive $power.guid | Out-Null
+                    if ($LASTEXITCODE -ne 0) { throw 'Cannot activate target power scheme.' }
+                    Result 'Power' $power.name 'restored'
+                } catch {
+                    & powercfg.exe /delete $power.guid | Out-Null
+                    throw
+                }
             }
-            $failed = 0
-            foreach ($setting in $power.settings) {
-                & powercfg.exe /setacvalueindex $power.guid $setting.subgroup $setting.setting $setting.ac | Out-Null
-                if ($LASTEXITCODE -ne 0) { $failed++ }
-                & powercfg.exe /setdcvalueindex $power.guid $setting.subgroup $setting.setting $setting.dc | Out-Null
-                if ($LASTEXITCODE -ne 0) { $failed++ }
-            }
-            if ($failed) { throw "$failed unsupported or failed power values; target was not activated." }
-            & powercfg.exe /setactive $power.guid | Out-Null
-            if ($LASTEXITCODE -ne 0) { throw 'Cannot activate target power scheme.' }
-            Result 'Power' $power.name 'restored'
         }
     } catch { Result 'Power' $power.name 'error' $_.Exception.Message }
 }
