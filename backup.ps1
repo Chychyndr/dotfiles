@@ -27,7 +27,7 @@ function Copy-One($app,$source,$relative) {
     try {
         $item = Get-Item -LiteralPath $source -Force
         if ($item.Attributes -band [IO.FileAttributes]::ReparsePoint) { Log $app $source 'skipped' 'reparse point'; return }
-        if ($excludedNames -contains $item.Name -or $item.Name -match '(?i)\.(log|dmp|kdbx|pfx|p12|pem|key|sqlite(-wal|-shm)?|ldb)$') { Log $app $source 'skipped' 'excluded type'; return }
+        if ($excludedNames -contains $item.Name -or $item.Name -match '(?i)\.(log|dmp|kdbx|pfx|p12|pem|key|sqlite(-wal|-shm)?|ldb|vscdb(\.backup|-wal|-shm)?)$') { Log $app $source 'skipped' 'excluded type'; return }
         if ($item.PSIsContainer) {
             foreach ($child in Get-ChildItem -LiteralPath $item.FullName -Force) {
                 Copy-One $app $child.FullName (Join-Path $relative $child.Name)
