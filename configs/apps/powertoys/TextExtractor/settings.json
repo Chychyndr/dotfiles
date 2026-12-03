@@ -1,0 +1,23 @@
+{
+  "properties": {
+    "DefaultActivationShortcut": {
+      "win": true,
+      "ctrl": false,
+      "alt": false,
+      "shift": true,
+      "code": 84,
+      "key": ""
+    },
+    "ActivationShortcut": {
+      "win": false,
+      "ctrl": false,
+      "alt": true,
+      "shift": true,
+      "code": 87,
+      "key": ""
+    },
+    "PreferredLanguage": "English (United States)"
+  },
+  "name": "TextExtractor",
+  "version": "1.0"
+}

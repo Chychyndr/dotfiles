@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "app": "Audacity",
+      "section": "Apps",
+      "source": "apps/audacity/audacity.cfg",
+      "destination": "%APPDATA%\\audacity\\audacity.cfg",
+      "mode": "copy",
+      "sha256": "467b3e1a1066787c1631a9182954c4ca6c0a9365b7623a29633615731eecde84"
+    },
+    {
+      "app": "Audacity",
+      "section": "Apps",
+      "source": "apps/audacity/pluginsettings.cfg",
+      "destination": "%APPDATA%\\audacity\\pluginsettings.cfg",
+      "mode": "copy",
+      "sha256": "59ee8f1e2c7f210b4c983de5ac5e241e02249989a18c9eee690a3d883c0c1e2f"
+    },
+    {
+      "app": "BetterDiscord",
+      "section": "Apps",
+      "source": "apps/betterdiscord/data/stable/custom.css",
+      "destination": "%APPDATA%\\BetterDiscord\\data\\stable\\custom.css",
+      "mode": "copy",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "app": "BetterDiscord",
+      "section": "Apps",
+      "source": "apps/betterdiscord/data/stable/settings.json",
+      "destination": "%APPDATA%\\BetterDiscord\\data\\stable\\settings.json",
+      "mode": "merge-json",
+      "sha256": "2fb6d3764b3fc1c99729121d70989016817fac44fd1da6a10d877fc625b1dfe7"
+    },
+    {
+      "app": "Discord",
+      "section": "Apps",
+      "source": "apps/discord/settings.json",
+      "destination": "%APPDATA%\\discord\\settings.json",
+      "mode": "merge-json",
+      "sha256": "c42071d0fc20ea391d372d3c7a804dd38a8edd2ba8ce7c7c4ef607e795421d62"
+    },
+    {
+      "app": "Everything",
+      "section": "Apps",
+      "source": "apps/everything/Everything.ini",
+      "destination": "%APPDATA%\\Everything\\Everything.ini",
+      "mode": "copy",
+      "sha256": "dfc79a20012e782a4ebe5a921015b9d793add8bc4eb34561cb17a8660df17595"
+    },
+    {
+      "app": "Fork",
+      "section": "Apps",
+      "source": "apps/fork/persistence/settings.json",
+      "destination": "%APPDATA%\\Fork\\persistence\\settings.json",
+      "mode": "merge-json",
+      "sha256": "93a5b4e71cd9786137274e22525392a8a8ea580e5847ea9495f0e3b075650a6c"
+    },
+    {
+      "app": "Helium",
+      "section": "Apps",
+      "source": "apps/helium/Default/Preferences",
+      "destination": "%LOCALAPPDATA%\\imput\\Helium\\User Data\\Default\\Preferences",
+      "mode": "merge-json",
+      "sha256": "f553b16a134821d3938fa26ae06adec1a9fdb22a0c6dfdcc1698d75c8611927f"
+    },
+    {
+      "app": "KeeWeb",
+      "section": "Apps",
+      "source": "apps/keeweb/Preferences",
+      "destination": "%APPDATA%\\KeeWeb\\Preferences",
+      "mode": "merge-json",
+      "sha256": "c1ace778b037dbe2fca17558a90039f1245d131ecac3d55cd18f642c99d4f711"
+    },
+    {
+      "app": "KeeWeb",
+      "section": "Apps",
+      "source": "apps/keeweb/window-position.json",
+      "destination": "%APPDATA%\\KeeWeb\\window-position.json",
+      "mode": "merge-json",
+      "sha256": "d8d26c55c3ab946e96e3fc53ea03c88193a71ced4bb0dca620f129b1e75d2f33"
+    },
+    {
+      "app": "Liner",
+      "section": "Apps",
+      "source": "apps/liner/Preferences",
+      "destination": "%APPDATA%\\@liner\\client\\Preferences",
+      "mode": "merge-json",
+      "sha256": "45740017df9a5704c972b4a11ab5f45e98d69ab70f28866ac5ecf9d5fb0f89c8"
+    },
+    {
+      "app": "Liner",
+      "section": "Apps",
+      "source": "apps/liner/overlay-settings.json",
+      "destination": "%APPDATA%\\@liner\\client\\overlay-settings.json",
+      "mode": "merge-json",
+      "sha256": "02e121a94afb364c8c10285e7f15581187e31d4a2ef557ae0e3f9c105cc15270"
+    },
+    {
+      "app": "LosslessCut",
+      "section": "Apps",
+      "source": "apps/losslesscut/Preferences",
+      "destination": "%APPDATA%\\LosslessCut\\Preferences",
+      "mode": "merge-json",
+      "sha256": "45740017df9a5704c972b4a11ab5f45e98d69ab70f28866ac5ecf9d5fb0f89c8"
+    },
+    {
+      "app": "LosslessCut",
+      "section": "Apps",
+      "source": "apps/losslesscut/config.json",
+      "destination": "%APPDATA%\\LosslessCut\\config.json",
+      "mode": "merge-json",
+      "sha256": "a27655d3a332394496a5efdf40f3db34832c94ff970314c07b59fb8791f69e30"
+    },
+    {
+      "app": "NVIDIA App / Control Panel",
+      "section": "Apps",
+      "source": "apps/nvidia/overrides.json",
+      "destination": "%LOCALAPPDATA%\\NVIDIA Corporation\\NVIDIA App\\overrides.json",
+      "mode": "merge-json",
+      "sha256": "ce3f1b4568859de25dc83bd1fe7e368961e9de5261b493ed3c5451877469113a"
+    },
+    {
+      "app": "NVIDIA App / Control Panel",
+      "section": "Apps",
+      "source": "apps/nvidia/storage.json",
+      "destination": "%LOCALAPPDATA%\\NVIDIA Corporation\\NVIDIA App\\storage.json",
+      "mode": "merge-json",
+      "sha256": "b8f8ce5c3426b3c5e6173172b37e7826c56f493f578d2485533e794a744f3e25"
+    },
+    {
+      "app": "OBS Studio",
+      "section": "Apps",
+      "source": "apps/obs/basic/scenes/Untitled.json",
+      "destination": "%APPDATA%\\obs-studio\\basic\\scenes\\Untitled.json",
+      "mode": "merge-json",
+      "sha256": "578a462204a2b581bbe8658b06f18188a7d182ea778949358a7806a913d14215"
+    },
+    {
+      "app": "OBS Studio",
+      "section": "Apps",
+      "source": "apps/obs/global.ini",
+      "destination": "%APPDATA%\\obs-studio\\global.ini",
+      "mode": "copy",
+      "sha256": "9cd2756499e902e4de3e4ae075fc5c97f6b38d870983f403053cd2d3a0f3496c"
+    },
+    {
+      "app": "OBS Studio",
+      "section": "Apps",
+      "source": "apps/obs/profiles/Untitled/basic.ini",
+      "destination": "%APPDATA%\\obs-studio\\basic\\profiles\\Untitled\\basic.ini",
+      "mode": "copy",
+      "sha256": "7b82364200d55baf5d3b350e807cc6bcab066aa659e318f2ff665996a986ce4b"
+    },
+    {
+      "app": "OBS Studio",
+      "section": "Apps",
+      "source": "apps/obs/profiles/Untitled/streamEncoder.json",
+      "destination": "%APPDATA%\\obs-studio\\basic\\profiles\\Untitled\\streamEncoder.json",
+      "mode": "merge-json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "app": "OBS Studio",
+      "section": "Apps",
+      "source": "apps/obs/user.ini",
+      "destination": "%APPDATA%\\obs-studio\\user.ini",
+      "mode": "copy",
+      "sha256": "41db0ba869d0280071192176732b361f14a36a0268e2bf936677edb597cdb28e"
+    },
+    {
+      "app": "OpenCode",
+      "section": "Apps",
+      "source": "apps/opencode-desktop/Preferences",
+      "destination": "%APPDATA%\\ai.opencode.desktop\\Preferences",
+      "mode": "merge-json",
+      "sha256": "45740017df9a5704c972b4a11ab5f45e98d69ab70f28866ac5ecf9d5fb0f89c8"
+    },
+    {
+      "app": "OpenCode",
+      "section": "Apps",
+      "source": "apps/opencode-desktop/opencode.settings",
+      "destination": "%APPDATA%\\ai.opencode.desktop\\opencode.settings",
+      "mode": "merge-json",
+      "sha256": "6f8dd28ce8824444577ed91814cb9aac55c58719ad787418f11b0a8a9740c13c"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/AdvancedPaste/settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\AdvancedPaste\\settings.json",
+      "mode": "merge-json",
+      "sha256": "125d4f91dba0dc1d27b1e3f8ce3df3380210c67ffaaadf4b0a36c5847181fe68"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/AlwaysOnTop/settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\AlwaysOnTop\\settings.json",
+      "mode": "merge-json",
+      "sha256": "5bf3b89ca8a3749491b6d1d40937e19cf26807f2da6e103ca0a597f051af98a8"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/Awake/settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\Awake\\settings.json",
+      "mode": "merge-json",
+      "sha256": "8dd3678a4cf0c7bbf090c9e2bf9883cee8d355c18010f253815af1ab12053e04"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/ColorPicker/settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\ColorPicker\\settings.json",
+      "mode": "merge-json",
+      "sha256": "153daf0c15e4ec711f2c2e38d5af8939364d2ed53651e8438b5f5e8899eebc57"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/FancyZones/settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\FancyZones\\settings.json",
+      "mode": "merge-json",
+      "sha256": "f5c9d1af74c5f5b704a28cd518f28807c8f521a94c1c64bd0010f46ea0135a9c"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/File Locksmith/file-locksmith-settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\File Locksmith\\file-locksmith-settings.json",
+      "mode": "merge-json",
+      "sha256": "65ad89f81e2d1a04e703425931c79c924a2e3ad4ddd3345b05385c3d309d4f96"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/Image Resizer/image-resizer-settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\Image Resizer\\image-resizer-settings.json",
+      "mode": "merge-json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/Keyboard Manager/settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\Keyboard Manager\\settings.json",
+      "mode": "merge-json",
+      "sha256": "3a9d774758572d0f734e72b265f37fec7ed74f0eb3d2403da1f5266997ea285e"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/Peek/settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\Peek\\settings.json",
+      "mode": "merge-json",
+      "sha256": "5cc410875a647e839e1c58bcba7ff23fe252b5e11b0da22894cd27a043a02744"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/PowerRename/power-rename-settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\PowerRename\\power-rename-settings.json",
+      "mode": "merge-json",
+      "sha256": "a8f5b213df38e7e8486fb9ce4f87453dafb29e17af7ed6265c8aa7ea38cb9075"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/PowerToys Run/settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\PowerToys Run\\settings.json",
+      "mode": "merge-json",
+      "sha256": "655fbb3bc6083fb285ba246e6fa581bba255c003131152f920905e9f9ab112d5"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/Shortcut Guide/settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\Shortcut Guide\\settings.json",
+      "mode": "merge-json",
+      "sha256": "bd6225c1922141fea35f2261673c13662e4ee1619bfbcb1f9292e9edb0385cdb"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/TextExtractor/settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\TextExtractor\\settings.json",
+      "mode": "merge-json",
+      "sha256": "55feea5107e28cc35f1777b1e5a19d3dfed88360c8fab80d3a1fd69ca85bf5b5"
+    },
+    {
+      "app": "PowerToys",
+      "section": "Apps",
+      "source": "apps/powertoys/settings.json",
+      "destination": "%LOCALAPPDATA%\\Microsoft\\PowerToys\\settings.json",
+      "mode": "merge-json",
+      "sha256": "8120c3de9d03314c3d40f76c41da5a7e6942e8b61df35374119e0d8b6d9eb12b"
+    },
+    {
+      "app": "Prism Launcher",
+      "section": "Apps",
+      "source": "apps/prism/prismlauncher.cfg",
+      "destination": "%APPDATA%\\PrismLauncher\\prismlauncher.cfg",
+      "mode": "copy",
+      "sha256": "dbfdd48c1c5bac27107e82d778111e525257150e1b4227be1b2b63bf47614b7b"
+    },
+    {
+      "app": "qBittorrent",
+      "section": "Apps",
+      "source": "apps/qbittorrent/categories.json",
+      "destination": "%APPDATA%\\qBittorrent\\categories.json",
+      "mode": "merge-json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "app": "qBittorrent",
+      "section": "Apps",
+      "source": "apps/qbittorrent/qBittorrent.ini",
+      "destination": "%APPDATA%\\qBittorrent\\qBittorrent.ini",
+      "mode": "copy",
+      "sha256": "8974dec64e60b482f8df00363f367340fcea4099f068b934fff7a5b680fd7361"
+    },
+    {
+      "app": "qBittorrent",
+      "section": "Apps",
+      "source": "apps/qbittorrent/watched_folders.json",
+      "destination": "%APPDATA%\\qBittorrent\\watched_folders.json",
+      "mode": "merge-json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "app": "ShareX",
+      "section": "Apps",
+      "source": "apps/sharex/ApplicationConfig.json",
+      "destination": "%DOCUMENTS%\\ShareX\\ApplicationConfig.json",
+      "mode": "merge-json",
+      "sha256": "b8d509c6ce78e112b96e21d20aa9df133555d2d1760582cc98a43488dbf96d30"
+    },
+    {
+      "app": "ShareX",
+      "section": "Apps",
+      "source": "apps/sharex/HotkeysConfig.json",
+      "destination": "%DOCUMENTS%\\ShareX\\HotkeysConfig.json",
+      "mode": "merge-json",
+      "sha256": "df628763612d95364971515ea34b15591f48a1d69a663a0a54e82f15c3fe307c"
+    },
+    {
+      "app": "Windows Terminal",
+      "section": "Apps",
+      "source": "apps/terminal/settings.json",
+      "destination": "%LOCALAPPDATA%\\Packages\\Microsoft.WindowsTerminal_8wekyb3d8bbwe\\LocalState\\settings.json",
+      "mode": "copy",
+      "sha256": "b8b5a5791559aa1948beb846fefd4e1cb5172dfccd8c7b4b16078963c132fc50"
+    },
+    {
+      "app": "TgWsProxy",
+      "section": "Apps",
+      "source": "apps/tgwsproxy/config.json",
+      "destination": "%APPDATA%\\TgWsProxy\\config.json",
+      "mode": "merge-json",
+      "sha256": "732552784fad1d9ff94879fb7290bb740da7941b1346ad3744f85fb0bfe99054"
+    },
+    {
+      "app": "VLC",
+      "section": "Apps",
+      "source": "apps/vlc/vlc-qt-interface.ini",
+      "destination": "%APPDATA%\\vlc\\vlc-qt-interface.ini",
+      "mode": "copy",
+      "sha256": "a265f13076d6efa9e5e3220e408153671f705375232778f29380ad525ffccf03"
+    },
+    {
+      "app": "VLC",
+      "section": "Apps",
+      "source": "apps/vlc/vlcrc",
+      "destination": "%APPDATA%\\vlc\\vlcrc",
+      "mode": "copy",
+      "sha256": "adbe1101a0588f68e2589d23542f28699283762d9447b012ff5d39e0d66c9b9c"
+    },
+    {
+      "app": "VS Code",
+      "section": "Apps",
+      "source": "apps/vscode/keybindings.json",
+      "destination": "%APPDATA%\\Code\\User\\keybindings.json",
+      "mode": "copy",
+      "sha256": "281fbbd7cf9da70b12ba49f2353ab1fb64513772316103b93ffadd4795360a31"
+    },
+    {
+      "app": "VS Code",
+      "section": "Apps",
+      "source": "apps/vscode/settings.json",
+      "destination": "%APPDATA%\\Code\\User\\settings.json",
+      "mode": "copy",
+      "sha256": "08b3785919580b4c18f26945530a658f7881c44cd339d996c0b6af3cbe7655e5"
+    },
+    {
+      "app": "Windhawk",
+      "section": "Windhawk",
+      "source": "apps/windhawk/UIData/user-data/User/settings.json",
+      "destination": "%PROGRAMDATA%\\Windhawk\\UIData\\user-data\\User\\settings.json",
+      "mode": "merge-json",
+      "sha256": "2ad2e0f2e8de7f751bd719dc21e7ee0135345a04b7282c53da33d3552f1510f1"
+    }
+  ],
+  "checksums": {
+    "apps/audacity/audacity.cfg": "467b3e1a1066787c1631a9182954c4ca6c0a9365b7623a29633615731eecde84",
+    "apps/audacity/pluginsettings.cfg": "59ee8f1e2c7f210b4c983de5ac5e241e02249989a18c9eee690a3d883c0c1e2f",
+    "apps/betterdiscord/data/stable/custom.css": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "apps/betterdiscord/data/stable/settings.json": "2fb6d3764b3fc1c99729121d70989016817fac44fd1da6a10d877fc625b1dfe7",
+    "apps/discord/settings.json": "c42071d0fc20ea391d372d3c7a804dd38a8edd2ba8ce7c7c4ef607e795421d62",
+    "apps/everything/Everything.ini": "dfc79a20012e782a4ebe5a921015b9d793add8bc4eb34561cb17a8660df17595",
+    "apps/fork/persistence/settings.json": "93a5b4e71cd9786137274e22525392a8a8ea580e5847ea9495f0e3b075650a6c",
+    "apps/helium/Default/Preferences": "f553b16a134821d3938fa26ae06adec1a9fdb22a0c6dfdcc1698d75c8611927f",
+    "apps/keeweb/Preferences": "c1ace778b037dbe2fca17558a90039f1245d131ecac3d55cd18f642c99d4f711",
+    "apps/keeweb/window-position.json": "d8d26c55c3ab946e96e3fc53ea03c88193a71ced4bb0dca620f129b1e75d2f33",
+    "apps/liner/Preferences": "45740017df9a5704c972b4a11ab5f45e98d69ab70f28866ac5ecf9d5fb0f89c8",
+    "apps/liner/overlay-settings.json": "02e121a94afb364c8c10285e7f15581187e31d4a2ef557ae0e3f9c105cc15270",
+    "apps/losslesscut/Preferences": "45740017df9a5704c972b4a11ab5f45e98d69ab70f28866ac5ecf9d5fb0f89c8",
+    "apps/losslesscut/config.json": "a27655d3a332394496a5efdf40f3db34832c94ff970314c07b59fb8791f69e30",
+    "apps/nvidia/overrides.json": "ce3f1b4568859de25dc83bd1fe7e368961e9de5261b493ed3c5451877469113a",
+    "apps/nvidia/storage.json": "b8f8ce5c3426b3c5e6173172b37e7826c56f493f578d2485533e794a744f3e25",
+    "apps/obs/basic/scenes/Untitled.json": "578a462204a2b581bbe8658b06f18188a7d182ea778949358a7806a913d14215",
+    "apps/obs/global.ini": "9cd2756499e902e4de3e4ae075fc5c97f6b38d870983f403053cd2d3a0f3496c",
+    "apps/obs/profiles/Untitled/basic.ini": "7b82364200d55baf5d3b350e807cc6bcab066aa659e318f2ff665996a986ce4b",
+    "apps/obs/profiles/Untitled/streamEncoder.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "apps/obs/user.ini": "41db0ba869d0280071192176732b361f14a36a0268e2bf936677edb597cdb28e",
+    "apps/opencode-desktop/Preferences": "45740017df9a5704c972b4a11ab5f45e98d69ab70f28866ac5ecf9d5fb0f89c8",
+    "apps/opencode-desktop/opencode.settings": "6f8dd28ce8824444577ed91814cb9aac55c58719ad787418f11b0a8a9740c13c",
+    "apps/powertoys/AdvancedPaste/settings.json": "125d4f91dba0dc1d27b1e3f8ce3df3380210c67ffaaadf4b0a36c5847181fe68",
+    "apps/powertoys/AlwaysOnTop/settings.json": "5bf3b89ca8a3749491b6d1d40937e19cf26807f2da6e103ca0a597f051af98a8",
+    "apps/powertoys/Awake/settings.json": "8dd3678a4cf0c7bbf090c9e2bf9883cee8d355c18010f253815af1ab12053e04",
+    "apps/powertoys/ColorPicker/settings.json": "153daf0c15e4ec711f2c2e38d5af8939364d2ed53651e8438b5f5e8899eebc57",
+    "apps/powertoys/FancyZones/settings.json": "f5c9d1af74c5f5b704a28cd518f28807c8f521a94c1c64bd0010f46ea0135a9c",
+    "apps/powertoys/File Locksmith/file-locksmith-settings.json": "65ad89f81e2d1a04e703425931c79c924a2e3ad4ddd3345b05385c3d309d4f96",
+    "apps/powertoys/Image Resizer/image-resizer-settings.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "apps/powertoys/Keyboard Manager/settings.json": "3a9d774758572d0f734e72b265f37fec7ed74f0eb3d2403da1f5266997ea285e",
+    "apps/powertoys/Peek/settings.json": "5cc410875a647e839e1c58bcba7ff23fe252b5e11b0da22894cd27a043a02744",
+    "apps/powertoys/PowerRename/power-rename-settings.json": "a8f5b213df38e7e8486fb9ce4f87453dafb29e17af7ed6265c8aa7ea38cb9075",
+    "apps/powertoys/PowerToys Run/settings.json": "655fbb3bc6083fb285ba246e6fa581bba255c003131152f920905e9f9ab112d5",
+    "apps/powertoys/Shortcut Guide/settings.json": "bd6225c1922141fea35f2261673c13662e4ee1619bfbcb1f9292e9edb0385cdb",
+    "apps/powertoys/TextExtractor/settings.json": "55feea5107e28cc35f1777b1e5a19d3dfed88360c8fab80d3a1fd69ca85bf5b5",
+    "apps/powertoys/settings.json": "8120c3de9d03314c3d40f76c41da5a7e6942e8b61df35374119e0d8b6d9eb12b",
+    "apps/prism/prismlauncher.cfg": "dbfdd48c1c5bac27107e82d778111e525257150e1b4227be1b2b63bf47614b7b",
+    "apps/qbittorrent/categories.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "apps/qbittorrent/qBittorrent.ini": "8974dec64e60b482f8df00363f367340fcea4099f068b934fff7a5b680fd7361",
+    "apps/qbittorrent/watched_folders.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "apps/sharex/ApplicationConfig.json": "b8d509c6ce78e112b96e21d20aa9df133555d2d1760582cc98a43488dbf96d30",
+    "apps/sharex/HotkeysConfig.json": "df628763612d95364971515ea34b15591f48a1d69a663a0a54e82f15c3fe307c",
+    "apps/terminal/settings.json": "b8b5a5791559aa1948beb846fefd4e1cb5172dfccd8c7b4b16078963c132fc50",
+    "apps/tgwsproxy/config.json": "732552784fad1d9ff94879fb7290bb740da7941b1346ad3744f85fb0bfe99054",
+    "apps/uv/python.json": "ceba64906284cccbc360de54877c020f4404e549d335396e97eed0454d99cc84",
+    "apps/uv/tools.json": "84b1c14e68260082e3e79edff0a78f4ebf1942cfd6c593246044ec2149cbb87d",
+    "apps/vlc/vlc-qt-interface.ini": "a265f13076d6efa9e5e3220e408153671f705375232778f29380ad525ffccf03",
+    "apps/vlc/vlcrc": "adbe1101a0588f68e2589d23542f28699283762d9447b012ff5d39e0d66c9b9c",
+    "apps/vscode/extensions.json": "12f82bff583fcd12cd7ecda1bb3094f5edb70359f8bb04e8c71a7c8b29fe7de2",
+    "apps/vscode/keybindings.json": "281fbbd7cf9da70b12ba49f2353ab1fb64513772316103b93ffadd4795360a31",
+    "apps/vscode/settings.json": "08b3785919580b4c18f26945530a658f7881c44cd339d996c0b6af3cbe7655e5",
+    "apps/windhawk/UIData/user-data/User/settings.json": "2ad2e0f2e8de7f751bd719dc21e7ee0135345a04b7282c53da33d3552f1510f1",
+    "browsers/firefox/extensions.json": "1bf04feb44c1eef9e5c5275ce764e0f1cd5506a58208b91b44fc1bf5b33252c8",
+    "browsers/firefox/user.js": "72a6b96c0158663a0f0db895c9db3697e7f8b9028429cbf6ea0fb1b272349e31",
+    "browsers/zen/extensions.json": "5bdf5f4e54546f1b2c31296d186aabb96c8ad695d04cb2656a8c731c2c53b835",
+    "browsers/zen/user.js": "4a98a9908614ae21efab94ff9e8b9609b5438a1b0b205820eb02eaf19866f69a",
+    "windhawk/mods.json": "6f59ace55b142004182898be61a83bdf50e21860f7a4a0f00a3682bf1919bd1b",
+    "windhawk/settings.reg": "925d03b5e6675d8221015da6c09d6d01c4900983f58292e75d02a830a0af6ed4",
+    "windows/audio-devices.json": "88f102bb86a3c239d9c6e941003b1acfa7e941436d481c66b33dc01019b7103f",
+    "windows/cursor-map.json": "1701a565bde26dbd8cc814a241acbc8a1a292d20c32ae28fcc6cdc62a2630da3",
+    "windows/default-apps.json": "742789e09a264655cd504ee1fadba35f94c027ff4b9e006d4ac0113c80327030",
+    "windows/display.json": "7e84d5474afeb380947a90fe2a569986a8c9aa08abe5ca64de947ea1412ac7b8",
+    "windows/fonts.json": "5d655379800696bde32fec5364b1d9a52e3442277caa3ddc7d48359db8f59ca7"
+  }
+}

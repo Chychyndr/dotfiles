@@ -1,0 +1,12 @@
+// Place your key bindings in this file to override the defaults
+[
+    {
+        "key": "alt+`",
+        "command": "python.execInTerminal"
+    },
+    {
+        "key": "ctrl+shift+`",
+        "command": "workbench.action.tasks.runTask",
+        "args": "Run Main Python"
+    }
+]

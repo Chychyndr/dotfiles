@@ -1,0 +1,11 @@
+{
+  "verbose": false,
+  "buf_kb": 256,
+  "pool_size": 4,
+  "log_max_mb": 5.0,
+  "check_updates": true,
+  "appearance": "auto",
+  "language": "ru",
+  "ws_keepalive_interval": 30,
+  "h2": true
+}

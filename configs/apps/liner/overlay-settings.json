@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "position": "top-center",
+  "shortcut": "Alt+Shift+O",
+  "likeShortcut": "Alt+Shift+L",
+  "mediaShortcuts": {},
+  "volumeHoldRepeats": true,
+  "autoShowOnMinimize": true,
+  "alwaysOnTop": true
+}

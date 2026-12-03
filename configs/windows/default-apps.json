@@ -1,0 +1,666 @@
+﻿[
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".3fr"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".3g2"
+    },
+    {
+        "progId":  "VLC.3gp",
+        "association":  ".3gp"
+    },
+    {
+        "progId":  "VLC.3gp2",
+        "association":  ".3gp2"
+    },
+    {
+        "progId":  "VLC.3gpp",
+        "association":  ".3gpp"
+    },
+    {
+        "progId":  "AppXvhc4p7vz4b485xfp46hhk3fq3grkdgjg",
+        "association":  ".3mf"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".aac"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".ac3"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".adt"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".adts"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".amr"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".ari"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".arw"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".asf"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".avci"
+    },
+    {
+        "progId":  "VLC.avi",
+        "association":  ".avi"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".avif"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".bay"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".bmp"
+    },
+    {
+        "progId":  "CABFolder",
+        "association":  ".cab"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".cap"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".cr2"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".cr3"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".crw"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".dcr"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".dcs"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".dib"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".divx"
+    },
+    {
+        "progId":  "AppXvvwq6wxamf7qhxd0vn6wm1wwehyxrdd6",
+        "association":  ".dng"
+    },
+    {
+        "progId":  "Word.Document.12",
+        "association":  ".docx"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".drf"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".ec3"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".eip"
+    },
+    {
+        "progId":  "AppXcesbfs704v2mjbts9dkr42s9vmrhxbkj",
+        "association":  ".emf"
+    },
+    {
+        "progId":  "AppXvepbp3z66accmsd0x877zbbxjctkpr6t",
+        "association":  ".epub"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".erf"
+    },
+    {
+        "progId":  "AppXkv2jqn1pq8ajm0p5dhgqde7aafykkrrn",
+        "association":  ".example"
+    },
+    {
+        "progId":  "AppXmgw6pxxs62rbgfp9petmdyb4fx7rnd4k",
+        "association":  ".fbx"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".fff"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".flac"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".gif"
+    },
+    {
+        "progId":  "AppXmgw6pxxs62rbgfp9petmdyb4fx7rnd4k",
+        "association":  ".glb"
+    },
+    {
+        "progId":  "AppXmgw6pxxs62rbgfp9petmdyb4fx7rnd4k",
+        "association":  ".gltf"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".heic"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".heif"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".hif"
+    },
+    {
+        "progId":  "FirefoxHTML-F0DC299D809B9700",
+        "association":  ".htm"
+    },
+    {
+        "progId":  "FirefoxHTML-F0DC299D809B9700",
+        "association":  ".html"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".ico"
+    },
+    {
+        "progId":  "AppX18q1gk8kdws5gt2g5c62cxc6qydq7tsw",
+        "association":  ".ics"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".iiq"
+    },
+    {
+        "progId":  "AppXzwr976v2e060wada4gabrk1x69h2dbwy",
+        "association":  ".inf"
+    },
+    {
+        "progId":  "AppXhk4des8gf2xat3wtyzc5q06ny78jhkqx",
+        "association":  ".ini"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".jfif"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".jpe"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".jpeg"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".jpg"
+    },
+    {
+        "progId":  "VSCode.js",
+        "association":  ".js"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".jxr"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".k25"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".kdc"
+    },
+    {
+        "progId":  "AppX4ztfk9wxr86nxmzzq47px0nh0e58b8fw",
+        "association":  ".log"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".m1v"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".m2t"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".m2ts"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".m2v"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".m3u"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".m4a"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".m4r"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".m4v"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".mef"
+    },
+    {
+        "progId":  "MSEdgeMHT",
+        "association":  ".mht"
+    },
+    {
+        "progId":  "MSEdgeMHT",
+        "association":  ".mhtml"
+    },
+    {
+        "progId":  "VLC.mid",
+        "association":  ".mid"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".mka"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".mkv"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".mod"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".mos"
+    },
+    {
+        "progId":  "VLC.mov",
+        "association":  ".mov"
+    },
+    {
+        "progId":  "VLC.mp2",
+        "association":  ".MP2"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".mp2v"
+    },
+    {
+        "progId":  "VLC.mp3",
+        "association":  ".mp3"
+    },
+    {
+        "progId":  "VLC.mp4",
+        "association":  ".mp4"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".mp4v"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".mpa"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".MPE"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".mpeg"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".mpg"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".mpv2"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".mrw"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".mts"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".nef"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".nrw"
+    },
+    {
+        "progId":  "AppXmgw6pxxs62rbgfp9petmdyb4fx7rnd4k",
+        "association":  ".obj"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".oga"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".ogg"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".ogm"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".ogv"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".ogx"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".opus"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".orf"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".ori"
+    },
+    {
+        "progId":  "Windows.XPSReachViewer",
+        "association":  ".oxps"
+    },
+    {
+        "progId":  "FirefoxPDF-F0DC299D809B9700",
+        "association":  ".pdf"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".pef"
+    },
+    {
+        "progId":  "AppXmgw6pxxs62rbgfp9petmdyb4fx7rnd4k",
+        "association":  ".ply"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".png"
+    },
+    {
+        "progId":  "AppXxf01pj590w7z9mxmyv3nx0a9ewj3e51g",
+        "association":  ".ps1"
+    },
+    {
+        "progId":  "AppXc9vj55m1n3559gcjff0scsqeket80zp7",
+        "association":  ".psd1"
+    },
+    {
+        "progId":  "AppX1b0e9ytcwx0wcmvkdey0h6af04t1ta3z",
+        "association":  ".psm1"
+    },
+    {
+        "progId":  "VSCode.py",
+        "association":  ".py"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".raf"
+    },
+    {
+        "progId":  "ArchiveFolder",
+        "association":  ".rar"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".raw"
+    },
+    {
+        "progId":  "AppXcesbfs704v2mjbts9dkr42s9vmrhxbkj",
+        "association":  ".rle"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".rw2"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".rwl"
+    },
+    {
+        "progId":  "AppX4ztfk9wxr86nxmzzq47px0nh0e58b8fw",
+        "association":  ".scp"
+    },
+    {
+        "progId":  "FirefoxHTML-F0DC299D809B9700",
+        "association":  ".shtml"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".sr2"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".srf"
+    },
+    {
+        "progId":  "AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h",
+        "association":  ".srw"
+    },
+    {
+        "progId":  "AppXvhc4p7vz4b485xfp46hhk3fq3grkdgjg",
+        "association":  ".stl"
+    },
+    {
+        "progId":  "FirefoxHTML-F0DC299D809B9700",
+        "association":  ".svg"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".thumb"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".tif"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".tiff"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".tod"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".TS"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".TTS"
+    },
+    {
+        "progId":  "AppX4ztfk9wxr86nxmzzq47px0nh0e58b8fw",
+        "association":  ".txt"
+    },
+    {
+        "progId":  "InternetShortcut",
+        "association":  ".url"
+    },
+    {
+        "progId":  "AppXpb1vntage8kvnwpyg40aqz34j851h4p1",
+        "association":  ".vcf"
+    },
+    {
+        "progId":  "VLC.wav",
+        "association":  ".wav"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".wdp"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".webm"
+    },
+    {
+        "progId":  "AppX43hnxtbyyps62jhe9sqpdzxn1790zetc",
+        "association":  ".webp"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".wm"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".wma"
+    },
+    {
+        "progId":  "AppXcesbfs704v2mjbts9dkr42s9vmrhxbkj",
+        "association":  ".wmf"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".wmv"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".WPL"
+    },
+    {
+        "progId":  "Windows.Sandbox",
+        "association":  ".wsb"
+    },
+    {
+        "progId":  "AppX4ztfk9wxr86nxmzzq47px0nh0e58b8fw",
+        "association":  ".wtx"
+    },
+    {
+        "progId":  "FirefoxHTML-F0DC299D809B9700",
+        "association":  ".xht"
+    },
+    {
+        "progId":  "FirefoxHTML-F0DC299D809B9700",
+        "association":  ".xhtml"
+    },
+    {
+        "progId":  "Excel.Sheet.12",
+        "association":  ".xlsx"
+    },
+    {
+        "progId":  "MSEdgeHTM",
+        "association":  ".xml"
+    },
+    {
+        "progId":  "Windows.XPSReachViewer",
+        "association":  ".xps"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".xvid"
+    },
+    {
+        "progId":  "CompressedFolder",
+        "association":  ".zip"
+    },
+    {
+        "progId":  "AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs",
+        "association":  ".zpl"
+    },
+    {
+        "progId":  "AppXp9gkwccvk6fa6yyfq3tmsk8ws2nprk1p",
+        "association":  "bingmaps"
+    },
+    {
+        "progId":  "MSEdgeHTM",
+        "association":  "ftp"
+    },
+    {
+        "progId":  "FirefoxURL-F0DC299D809B9700",
+        "association":  "http"
+    },
+    {
+        "progId":  "FirefoxURL-F0DC299D809B9700",
+        "association":  "https"
+    },
+    {
+        "progId":  "AppXbx2ce4vcxjdhff3d1ms66qqzk12zn827",
+        "association":  "mailto"
+    },
+    {
+        "progId":  "MSEdgeHTM",
+        "association":  "microsoft-edge"
+    },
+    {
+        "progId":  "MSEdgeHTM",
+        "association":  "microsoft-edge-holographic"
+    },
+    {
+        "progId":  "AppX1scw7cgxcz9hmq03sd8qajzg3s9t7901",
+        "association":  "ms-outlook"
+    },
+    {
+        "progId":  "AppXfeq5vwnakrw6cy02kzhq8ekhhsremh62",
+        "association":  "ms-screenclip"
+    },
+    {
+        "progId":  "MSEdgeHTM",
+        "association":  "ms-xbl-3d8b930f"
+    },
+    {
+        "progId":  "AppXtggqqtcfspt6ks3fjzyfppwc05yxwtwy",
+        "association":  "mswindowsmusic"
+    },
+    {
+        "progId":  "AppX6w6n4f8xch1s3vzwf3af6bfe88qhxbza",
+        "association":  "mswindowsvideo"
+    },
+    {
+        "progId":  "MSEdgeHTM",
+        "association":  "read"
+    },
+    {
+        "progId":  "AyuGram.tg",
+        "association":  "tg"
+    }
+]

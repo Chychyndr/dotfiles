@@ -1,0 +1,30 @@
+﻿[
+    {
+        "Name":  "USB Audio Device",
+        "Manufacturer":  "(Generic USB Audio)"
+    },
+    {
+        "Name":  "High Definition Audio Device",
+        "Manufacturer":  "Microsoft"
+    },
+    {
+        "Name":  "NVIDIA High Definition Audio",
+        "Manufacturer":  "NVIDIA"
+    },
+    {
+        "Name":  "USB Audio Device",
+        "Manufacturer":  "(Generic USB Audio)"
+    },
+    {
+        "Name":  "Steam Streaming Microphone",
+        "Manufacturer":  "Valve Corporation Audio DDK"
+    },
+    {
+        "Name":  "Steam Streaming Speakers",
+        "Manufacturer":  "Valve Corporation Audio DDK"
+    },
+    {
+        "Name":  "NVIDIA Virtual Audio Device (Wave Extensible) (WDM)",
+        "Manufacturer":  "NVIDIA"
+    }
+]

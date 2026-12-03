@@ -1,0 +1,12 @@
+{
+  "properties": {
+    "keepDisplayOn": false,
+    "mode": 0,
+    "intervalHours": 0,
+    "intervalMinutes": 1,
+    "expirationDateTime": "2026-07-02T11:16:29.8946727+03:00",
+    "customTrayTimes": {}
+  },
+  "name": "Awake",
+  "version": "0.100.2.0"
+}

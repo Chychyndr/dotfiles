@@ -1,0 +1,9 @@
+{
+  "MaxConsoleLines": 1000,
+  "MaxConsoleLinesPerSecond": 10,
+  "EnableDiscordBot": false,
+  "UseBetaVersions": false,
+  "ConsoleThrottling": true,
+  "RichPresence": true,
+  "SystemTrayOptions": 0
+}

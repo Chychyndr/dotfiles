@@ -1,0 +1,27 @@
+{
+  "audioSubsystem": "experimental",
+  "offloadAdmControls": true,
+  "DESKTOP_TTI_REMOVE_V8_CACHE_CLEAR": false,
+  "DESKTOP_TTI_EARLY_UPDATE_CHECK": true,
+  "chromiumSwitches": {},
+  "DANGEROUS_ENABLE_DEVTOOLS_ONLY_ENABLE_IF_YOU_KNOW_WHAT_YOURE_DOING": true,
+  "MIN_WIDTH": 800,
+  "MIN_HEIGHT": 500,
+  "BACKGROUND_COLOR": "#00000000",
+  "asyncVideoInputDeviceInit": true,
+  "IS_MAXIMIZED": true,
+  "IS_MINIMIZED": false,
+  "DESKTOP_TTI_DNSTCP_WARMUP": true,
+  "DESKTOP_TTI_UPDATE_BACKOFF_MAX_MS": 30000,
+  "DESKTOP_TTI_SPLASH_USE_WEBP": true,
+  "DESKTOP_TTI_HTTP_CDT": true,
+  "DESKTOP_TTI_UPDATE_BACKOFF_ALGO": 1,
+  "DESKTOP_PROCESS_POLLING_PERF": true,
+  "DESKTOP_PERF_KEEP_RENDERER_LOG_FILE_OPEN": true,
+  "WINDOW_BOUNDS": {
+    "x": -1912,
+    "y": 216,
+    "width": 1904,
+    "height": 1072
+  }
+}

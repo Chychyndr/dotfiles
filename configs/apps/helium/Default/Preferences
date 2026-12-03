@@ -1,0 +1,31 @@
+{
+  "helium": {
+    "completed_onboarding": true,
+    "services": {
+      "schema_version": 1,
+      "user_consented": true
+    }
+  },
+  "vertical_tabs": {
+    "collapsed_state": false,
+    "uncollapsed_width": 200
+  },
+  "toolbar": {
+    "pinned_cast_migration_complete": true,
+    "pinned_chrome_labs_migration_complete": true
+  },
+  "intl": {
+    "selected_languages": "en-US,en"
+  },
+  "spellcheck": {
+    "dictionaries": [
+      "en-US"
+    ],
+    "dictionary": ""
+  },
+  "accessibility": {
+    "captions": {
+      "headless_caption_enabled": false
+    }
+  }
+}

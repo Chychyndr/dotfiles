@@ -1,0 +1,70 @@
+[
+  {
+    "role": "Arrow",
+    "file": "pointer.cur"
+  },
+  {
+    "role": "Help",
+    "file": "help.cur"
+  },
+  {
+    "role": "AppStarting",
+    "file": "working.ani"
+  },
+  {
+    "role": "Wait",
+    "file": "busy.ani"
+  },
+  {
+    "role": "Crosshair",
+    "file": "precision.cur"
+  },
+  {
+    "role": "IBeam",
+    "file": "beam.cur"
+  },
+  {
+    "role": "NWPen",
+    "file": "handwriting.cur"
+  },
+  {
+    "role": "No",
+    "file": "unavailable.cur"
+  },
+  {
+    "role": "SizeNS",
+    "file": "vert.cur"
+  },
+  {
+    "role": "SizeWE",
+    "file": "horz.cur"
+  },
+  {
+    "role": "SizeNWSE",
+    "file": "dgn1.cur"
+  },
+  {
+    "role": "SizeNESW",
+    "file": "dgn2.cur"
+  },
+  {
+    "role": "SizeAll",
+    "file": "move.cur"
+  },
+  {
+    "role": "UpArrow",
+    "file": "alternate.cur"
+  },
+  {
+    "role": "Hand",
+    "file": "link.cur"
+  },
+  {
+    "role": "Pin",
+    "file": "pin.cur"
+  },
+  {
+    "role": "Person",
+    "file": "person.cur"
+  }
+]

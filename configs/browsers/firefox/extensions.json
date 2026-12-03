@@ -1,0 +1,97 @@
+[
+  {
+    "id": "{c3c10168-4186-445c-9c5b-63f12b8e2c87}",
+    "version": "1.13.0",
+    "active": true
+  },
+  {
+    "id": "firefox@tampermonkey.net",
+    "version": "5.5.0",
+    "active": true
+  },
+  {
+    "id": "idcac-pub@guus.ninja",
+    "version": "1.1.9",
+    "active": true
+  },
+  {
+    "id": "firefox@getsharex.com",
+    "version": "2.1.0",
+    "active": true
+  },
+  {
+    "id": "sponsorBlocker@ajay.app",
+    "version": "6.1.7",
+    "active": true
+  },
+  {
+    "id": "jid1-BoFifL9Vbdl2zQ@jetpack",
+    "version": "3.0.2",
+    "active": true
+  },
+  {
+    "id": "simple-translate@sienori",
+    "version": "3.1.0",
+    "active": true
+  },
+  {
+    "id": "suziwen1@gmail.com",
+    "version": "3.5.2",
+    "active": true
+  },
+  {
+    "id": "jid1-MnnxcxisBPnSXQ@jetpack",
+    "version": "2026.9.15",
+    "active": true
+  },
+  {
+    "id": "{1be309c5-3e4f-4b99-927d-bb500eb4fa88}",
+    "version": "5.0.0",
+    "active": true
+  },
+  {
+    "id": "addon@darkreader.org",
+    "version": "4.9.135",
+    "active": true
+  },
+  {
+    "id": "{e6fc2bbd-183e-4518-9ea5-04a8a913ab00}",
+    "version": "5.6.22",
+    "active": true
+  },
+  {
+    "id": "@testpilot-containers",
+    "version": "8.4.1",
+    "active": true
+  },
+  {
+    "id": "forecast-extension@terraminer.com",
+    "version": "2.0.3",
+    "active": true
+  },
+  {
+    "id": "newtab@mozilla.org",
+    "version": "162.1.20261118.30642",
+    "active": true
+  },
+  {
+    "id": "{5d0d1f87-5991-42d3-98c3-54878ead1ed1}",
+    "version": "21.1.0",
+    "active": true
+  },
+  {
+    "id": "uBlock0@raymondhill.net",
+    "version": "1.77.4",
+    "active": true
+  },
+  {
+    "id": "firefox@betterttv.net",
+    "version": "7.7.35",
+    "active": true
+  },
+  {
+    "id": "firefox@web-highlights.com",
+    "version": "13.0.63",
+    "active": false
+  }
+]

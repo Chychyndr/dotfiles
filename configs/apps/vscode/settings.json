@@ -1,0 +1,34 @@
+{
+    "files.autoSave": "afterDelay",
+    "lldb.suppressUpdateNotifications": true,
+    "security.workspace.trust.untrustedFiles": "newWindow",
+    "python.analysis.typeCheckingMode": "basic",
+    "workbench.colorTheme": "Bearded Theme Anthracite",
+    "git.autofetch": true,
+    "explorer.confirmDelete": false,
+    "workbench.activityBar.location": "bottom",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "sonarlint.automaticAnalysis": false,
+    "redhat.telemetry.enabled": true,
+    "explorer.confirmDragAndDrop": false,
+    "git.openRepositoryInParentFolders": "always",
+    "chatgpt.localeOverride": "ru-RU",
+    "window.commandCenter": false,
+    "gitlens.ai.model": "gitkraken",
+    "gitlens.ai.gitkraken.model": "gemini:gemini-2.0-flash",
+    "editor.unicodeHighlight.nonBasicASCII": false,
+    "terminal.integrated.initialHint": false,
+    "extensions.ignoreRecommendations": true,
+    "sqlite3-editor.ui.recordCountingLimitMilliseconds": 99999999,
+    "sqlite3-editor.ui.movePanelIfSpaceAllows": "bottom",
+    "sqlite3-editor.ui.minimizePanel": true,
+    "chat.disableAIFeatures": true,
+    "workbench.editorAssociations": {
+        "*.db": "sqlite3-editor.editor"
+    },
+    "security.allowedUNCHosts": [
+        "wsl.localhost"
+    ],
+    "window.newWindowProfile": "По умолчанию",
+    
+}

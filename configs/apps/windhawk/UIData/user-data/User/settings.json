@@ -1,0 +1,33 @@
+{
+  "update.mode": "none",
+  "update.showReleaseNotes": false,
+  "extensions.autoCheckUpdates": false,
+  "extensions.autoUpdate": false,
+  "files.autoSave": "afterDelay",
+  "window.title": "${dirty}${activeEditorShort}${separator}${appName}",
+  "workbench.enableExperiments": false,
+  "workbench.settings.enableNaturalLanguageSearch": false,
+  "workbench.editor.restoreViewState": false,
+  "workbench.tips.enabled": false,
+  "workbench.layoutControl.enabled": false,
+  "security.workspace.trust.enabled": false,
+  "editor.inlayHints.enabled": "off",
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+  "clangd.path": "${env:WINDHAWK_COMPILER_PATH}\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "-header-insertion=never"
+  ],
+  "clangd.checkUpdates": false,
+  "window.menuBarVisibility": "compact",
+  "workbench.activityBar.visible": false,
+  "workbench.editor.showTabs": false,
+  "workbench.statusBar.visible": false,
+  "git.enabled": false,
+  "git.showProgress": false,
+  "git.decorations.enabled": false,
+  "git.ignoreMissingGitWarning": true,
+  "git.ignoreLegacyWarning": true,
+  "git.ignoreWindowsGit27Warning": true
+}

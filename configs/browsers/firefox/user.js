@@ -1,0 +1,16 @@
+user_pref("browser.tabs.splitview.hasUsed", true);
+user_pref("browser.theme.toolbar-theme", 0);
+user_pref("browser.toolbars.bookmarks.visibility", "always");
+user_pref("browser.urlbar.lastUrlbarSearchSeconds", 1796130561);
+user_pref("browser.urlbar.placeholderName", "Google");
+user_pref("browser.urlbar.placeholderName.private", "Google");
+user_pref("browser.urlbar.quickactions.timesShownOnboardingLabel", 3);
+user_pref("browser.urlbar.quicksuggest.migrationVersion", 7);
+user_pref("browser.urlbar.suggest.bookmark", false);
+user_pref("browser.urlbar.suggest.engines", false);
+user_pref("browser.urlbar.suggest.openpage", false);
+user_pref("browser.urlbar.suggest.trending", false);
+user_pref("browser.urlbar.tipShownCount.searchTip_onboard", 4);
+user_pref("browser.urlbar.tipShownCount.searchTip_redirect", 4);
+user_pref("ui.osk.debug.keyboardDisplayReason", "IKPOS: Touch screen not found.");
+user_pref("ui.systemUsesDarkTheme", 1);
