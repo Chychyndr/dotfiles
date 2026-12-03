@@ -5,6 +5,8 @@ reviewed package's aggregate SHA-256 before the destination is created.
 Python standard library only.
 """
 import argparse
+import re
+import sys
 import hashlib
 import json
 import ntpath
@@ -302,5 +304,90 @@ def main():
     print("Verified 114 files:", output)
     print("No settings changed. No files uploaded.")
 
-if __name__ == "__main__":
-    main()
+
+def make_public(data):
+    if aggregate(data) != EXPECTED:
+        raise ValueError('Input does not match the reviewed local payload.')
+    manifest=json.loads(data['manifest.json'])
+    public={k:v for k,v in data.items() if not k.startswith(('assets/','apps/windhawk/ModsSource/','apps/windhawk/Engine/ModsWritable/')) and k not in ('manifest.json','processing.json')}
+    def ini(path, keys=(), sections=()):
+        lines=public[path].decode('utf-8-sig').splitlines()
+        out=[]; skip=False
+        for line in lines:
+            if line.startswith('['):
+                skip=line[1:].split(']',1)[0].lower() in sections
+            if skip: continue
+            if '=' in line and not line.startswith(('#',';')):
+                key,value=line.split('=',1)
+                if key.lower() in keys or re.search(r'(?i)[a-z]:[\\/]|%5cusers%5c|file://',value): continue
+            out.append(line)
+        public[path]=('\n'.join(out)+'\n').encode('utf-8')
+    ini('apps/audacity/audacity.cfg', ('updatescheduledtime','lastused','tempdir','defaultpath'),('recentfiles','activeprojects'))
+    ini('apps/vlc/vlc-qt-interface.ini', ('filedialog-path','updatedate'),('recentsmrl',))
+    ini('apps/prism/prismlauncher.cfg',('javasignature','modrinthtoken','flamekeyoverride','selectedinstance','lastusedgroupfornewinstance'))
+    ini('apps/obs/global.ini',('installguid',))
+    ini('apps/obs/profiles/Untitled/basic.ini')
+    ini('apps/qbittorrent/qBittorrent.ini',('lastdir',))
+    ini('apps/everything/Everything.ini',('ntfs_volume_paths',))
+    p='apps/vlc/vlcrc'
+    public[p]=('\n'.join(l for l in public[p].decode('utf-8-sig').splitlines() if l.strip() and not l.startswith('#'))+'\n').encode()
+    def change(path, fn):
+        obj=json.loads(public[path].decode('utf-8-sig')); fn(obj); public[path]=dump(obj)
+    def obs(obj):
+        for source in obj.get('sources',[]):
+            for k in ('window','monitor_id'): source.get('settings',{}).pop(k,None)
+    change('apps/obs/basic/scenes/Untitled.json',obs)
+    change('apps/losslesscut/config.json',lambda d:d.pop('outSegTemplate',None))
+    change('apps/sharex/ApplicationConfig.json',lambda d:d.get('DefaultTaskSettings',{}).pop('ExternalPrograms',None))
+    p='apps/terminal/settings.json'
+    t=public[p].decode('utf-8-sig')
+    t,n=re.subn(r',\s*\{\s*"background"\s*:\s*"#350425".*?"name"\s*:\s*"Multipass"\s*\}', '',t,flags=re.S)
+    if n!=1: raise ValueError('Unexpected Terminal profile.')
+    json.loads(t); public[p]=t.encode('utf-8')
+    p='windhawk/settings.reg'
+    t=public[p].decode('utf-16')
+    t=re.sub(r'(?m)^"statsTimerLastTime"=.*\r?\n','',t)
+    public[p]=t.encode('utf-16')
+    manifest['files']=[dict(e,sha256=sha(public[e['source']])) for e in manifest['files'] if e['source'] in public]
+    manifest['checksums']={p:sha(b) for p,b in sorted(public.items())}
+    public['manifest.json']=dump(manifest)
+    if len(public)!=65 or aggregate(public)!='91eb360703f535fd746cd0fb267f2b1fc99961158ff80fe93b4fa6dbb0dc49de':
+        raise ValueError('Public output does not match the reviewed snapshot. Nothing written.')
+    return public
+
+def public_main():
+    parser=argparse.ArgumentParser(description='Prepare the reviewed public configuration snapshot. No upload is performed.')
+    parser.add_argument('--public',action='store_true',required=True)
+    parser.add_argument('--source',type=Path,default=Path(os.environ['LOCALAPPDATA'])/'dotfiles-payload')
+    parser.add_argument('--output',type=Path,default=Path(__file__).resolve().parent/'configs')
+    args=parser.parse_args()
+    source=args.source.resolve()
+    output=args.output.resolve()
+    if not source.is_dir() or output==source or output in source.parents or source in output.parents:
+        parser.error('Source must be the verified local payload and output must be separate.')
+    data={p.relative_to(source).as_posix():p.read_bytes() for p in source.rglob('*') if p.is_file()}
+    public=make_public(data)
+    if output.exists():
+        existing={p.relative_to(output).as_posix():p.read_bytes() for p in output.rglob('*') if p.is_file()}
+        if existing==public:
+            print('Public snapshot already prepared:',output)
+            return
+        raise FileExistsError('Refusing to overwrite an existing configuration directory.')
+    output.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=output.parent) as tmp:
+        stage=Path(tmp)/'configs'
+        stage.mkdir()
+        for relative, content in public.items():
+            dest=stage/relative
+            dest.parent.mkdir(parents=True,exist_ok=True)
+            dest.write_bytes(content)
+        shutil.move(str(stage),str(output))
+    print('Prepared 65 reviewed public files:',output)
+    print('Original payload, including third-party assets, remains local. No upload performed.')
+
+if __name__ == '__main__':
+    if '--public' in sys.argv[1:]:
+        public_main()
+    else:
+        main()
+
