@@ -1,0 +1,182 @@
+{
+  "registry": {
+    "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize": {
+      "AppsUseLightTheme": {
+        "kind": "DWord",
+        "value": 0
+      },
+      "SystemUsesLightTheme": {
+        "kind": "DWord",
+        "value": 0
+      },
+      "EnableTransparency": {
+        "kind": "DWord",
+        "value": 0
+      },
+      "ColorPrevalence": {
+        "kind": "DWord",
+        "value": 0
+      }
+    },
+    "HKCU:\\Software\\Microsoft\\Windows\\DWM": {
+      "ColorPrevalence": {
+        "kind": "DWord",
+        "value": 1
+      },
+      "AccentColor": {
+        "kind": "DWord",
+        "value": -12632257
+      },
+      "ColorizationColor": {
+        "kind": "DWord",
+        "value": -1002488001
+      },
+      "ColorizationAfterglow": {
+        "kind": "DWord",
+        "value": -1002488001
+      }
+    },
+    "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced": {
+      "Hidden": {
+        "kind": "DWord",
+        "value": 1
+      },
+      "HideFileExt": {
+        "kind": "DWord",
+        "value": 0
+      },
+      "ShowSuperHidden": {
+        "kind": "DWord",
+        "value": 1
+      },
+      "LaunchTo": {
+        "kind": "DWord",
+        "value": 1
+      },
+      "TaskbarAl": {
+        "kind": "DWord",
+        "value": 1
+      },
+      "TaskbarMn": {
+        "kind": "DWord",
+        "value": 0
+      },
+      "ShowTaskViewButton": {
+        "kind": "DWord",
+        "value": 0
+      },
+      "SeparateProcess": {
+        "kind": "DWord",
+        "value": 0
+      },
+      "ShowStatusBar": {
+        "kind": "DWord",
+        "value": 1
+      }
+    },
+    "HKCU:\\Control Panel\\Desktop": {
+      "WallpaperStyle": {
+        "kind": "String",
+        "value": "10"
+      },
+      "TileWallpaper": {
+        "kind": "String",
+        "value": "0"
+      },
+      "Win8DpiScaling": {
+        "kind": "DWord",
+        "value": 0
+      },
+      "MenuShowDelay": {
+        "kind": "String",
+        "value": "400"
+      },
+      "DragFullWindows": {
+        "kind": "String",
+        "value": "1"
+      },
+      "FontSmoothing": {
+        "kind": "String",
+        "value": "2"
+      },
+      "FontSmoothingType": {
+        "kind": "DWord",
+        "value": 2
+      }
+    },
+    "HKCU:\\Control Panel\\Mouse": {
+      "MouseSensitivity": {
+        "kind": "String",
+        "value": "10"
+      },
+      "MouseSpeed": {
+        "kind": "String",
+        "value": "1"
+      },
+      "MouseThreshold1": {
+        "kind": "String",
+        "value": "6"
+      },
+      "MouseThreshold2": {
+        "kind": "String",
+        "value": "10"
+      },
+      "SwapMouseButtons": {
+        "kind": "String",
+        "value": "0"
+      },
+      "DoubleClickSpeed": {
+        "kind": "String",
+        "value": "500"
+      },
+      "MouseHoverTime": {
+        "kind": "String",
+        "value": "400"
+      }
+    },
+    "HKCU:\\Control Panel\\Keyboard": {
+      "KeyboardDelay": {
+        "kind": "String",
+        "value": "1"
+      },
+      "KeyboardSpeed": {
+        "kind": "String",
+        "value": "31"
+      }
+    }
+  },
+  "wallpaper": "%SystemRoot%\\web\\wallpaper\\Windows\\img19.jpg",
+  "cursor": {
+    "scheme": "Windows 11 Cursors Light by Jepri Creations",
+    "size": 32,
+    "directory": "%SystemRoot%\\Cursors\\Windows_11_light",
+    "roles": {
+      "Arrow": "pointer.cur",
+      "Help": "help.cur",
+      "AppStarting": "working.ani",
+      "Wait": "busy.ani",
+      "Crosshair": "precision.cur",
+      "IBeam": "beam.cur",
+      "NWPen": "handwriting.cur",
+      "No": "unavailable.cur",
+      "SizeNS": "vert.cur",
+      "SizeWE": "horz.cur",
+      "SizeNWSE": "dgn1.cur",
+      "SizeNESW": "dgn2.cur",
+      "SizeAll": "move.cur",
+      "UpArrow": "alternate.cur",
+      "Hand": "link.cur",
+      "Pin": "pin.cur",
+      "Person": "person.cur"
+    }
+  },
+  "display": {
+    "width": 2560,
+    "height": 1440,
+    "reportedRefreshHz": 164
+  },
+  "power": {
+    "scheme": "Ultimate Performance",
+    "guid": "f940e574-0916-44d0-af1d-378fc29ce0ba"
+  }
+}
