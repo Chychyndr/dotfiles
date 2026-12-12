@@ -29,4 +29,4 @@ Exports are local and may contain private data. Never commit raw exports. No sch
 
 `prepare-payload.py` reconstructs the reviewed December 3 snapshot from the original exports. The `--public` option prepares the reviewed public snapshot in `configs/` only if the input matches its pinned checksum. It does not publish or overwrite a different snapshot.
 
-Some installation and hardware-specific settings still require manual steps. Full recovery on a fresh Windows installation has not been tested.
+Some installation and hardware-specific settings still require manual steps.
